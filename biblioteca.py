@@ -1,5 +1,4 @@
 #biblioteca
-import json
 biblioteca = {}
 
 def adicionar_jogos(biblioteca):

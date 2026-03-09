@@ -1,0 +1,62 @@
+{
+    "GTA V": {
+        "horas": 597.5,
+        "genero": "Acao",
+        "favoritos": "sim",
+        "nota": 10.0
+    },
+    "Dwarf Fortress": {
+        "horas": 383.9,
+        "genero": "Colonia",
+        "favoritos": "sim",
+        "nota": 10.0
+    },
+    "The Witcher 3": {
+        "horas": 312.7,
+        "genero": "RPG",
+        "favoritos": "sim",
+        "nota": 9.5
+    },
+    "Counter Strike 2": {
+        "horas": 187.7,
+        "genero": "FPS",
+        "favoritos": "nao",
+        "nota": 8.0
+    },
+    "Darkest Dungeon": {
+        "horas": 166.2,
+        "genero": "RPG",
+        "favoritos": "sim",
+        "nota": 9.0
+    },
+    "Dead By Daylight": {
+        "horas": 160.8,
+        "genero": "Horror",
+        "favoritos": "nao",
+        "nota": 8.5
+    },
+    "Subnautica": {
+        "horas": 107.3,
+        "genero": "Survival",
+        "favoritos": "sim",
+        "nota": 9.5
+    },
+    "Total War: Shogun 2": {
+        "horas": 103.2,
+        "genero": "Estrategia",
+        "favoritos": "sim",
+        "nota": 9.5
+    },
+    "Hollow Knight": {
+        "horas": 97.6,
+        "genero": "Metroidvania",
+        "favoritos": "sim",
+        "nota": 9.5
+    },
+    "Don't Starve Together": {
+        "horas": 95.8,
+        "genero": "Survival",
+        "favoritos": "nao",
+        "nota": 9.0
+    }
+}
